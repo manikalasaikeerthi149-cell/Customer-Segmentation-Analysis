@@ -152,6 +152,6 @@ Customer_Segmentation/
 
 ## Author
 
-**Name:** Your Name
+**Name:** Sai Keerthi
 
 **Internship:** Oasis Infobyte - Data Analytics Internship
